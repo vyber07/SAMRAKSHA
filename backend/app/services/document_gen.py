@@ -1,4 +1,4 @@
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 import hashlib, io, os
 
 # Default legacy mappings
